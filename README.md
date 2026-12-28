@@ -51,8 +51,27 @@ analysis.
 
 # TABULATION 
 
+<img width="986" height="1600" alt="image" src="https://github.com/user-attachments/assets/53c3c6fb-121c-4649-b00f-d3aa45a34c46" />
+
+
 # CALCULATION 
+
+<img width="978" height="1600" alt="image" src="https://github.com/user-attachments/assets/d9f94a50-ae1c-4946-b7fa-60ef4247f625" />
+
+<img width="952" height="1306" alt="image" src="https://github.com/user-attachments/assets/f6de58c4-bdce-4e94-bf46-c2bdbeaceff2" />
+
 
 # MODEL GRAPH 
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/60eb6b7c-dc9e-46bc-838f-5cb848f22227" />
+
+
+# MARK SPLIT UP
+
+<img width="1599" height="928" alt="image" src="https://github.com/user-attachments/assets/15597bb7-622f-488b-b582-06496ed28ecf" />
+
+
 # RESULT
+
+<img width="1600" height="631" alt="image" src="https://github.com/user-attachments/assets/7afabe02-20e4-47ff-9cae-dc093ab3c88e" />
+
